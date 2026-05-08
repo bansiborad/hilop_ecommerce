@@ -1,0 +1,82 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Build output
+dist/
+build/
+.next/
+out/
+.expo/
+.expo-shared/
+android/app/build/
+android/build/
+ios/build/
+**/build/
+**/dist/
+
+# TypeScript
+*.tsbuildinfo
+
+# Env files
+.env
+.env.*
+
+# Local VS Code settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# npm/yarn/pnpm lockfiles
+# Keep lockfiles committed for repeatable installs
+
+# Docker
+docker-compose.override.yml
+**/docker-compose.override.yml
+
+# Misc
+*.pem
+*.log
+
+# React Native
+*.keystore
+*.jks
+
+# Expo
+.expo/*
+
+# Android
+**/android/**/gradle-wrapper.jar
+**/android/**/.gradle/
+**/android/**/local.properties
+**/android/**/generated/
+**/android/**/captures/
+
+# iOS / macOS
+**/ios/Pods/
+**/ios/Podfile.lock
+**/ios/Runner.xcworkspace/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+
+# JetBrains
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
